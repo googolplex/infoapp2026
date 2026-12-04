@@ -2,7 +2,7 @@
 
 **Asignatura:** Informática Aplicada 2026 — Facultad Politécnica, Universidad Nacional de Asunción (FP-UNA)  
 **Fecha de registro:** 04/12/2026  
-**Estado:** ABIERTA — propuesta revisada, pendiente de validación docente  
+**Estado:** EXAMEN APROBADO POR EL DOCENTE — pendiente de publicación, aplicación y cierre  
 **Repositorio/rama:** `googolplex/infoapp2026` / `main`
 
 ## Objetivo
@@ -120,7 +120,7 @@ La misión podrá considerarse completa cuando:
 
 ## Actualización 04/12/2026 — revisión de la muestra y modalidad alternativa
 
-**Estado:** propuesta revisada preparada para revisión docente; pendiente de publicación y aplicación.
+**Estado:** propuesta revisada aprobada por el docente el 04/12/2026; pendiente de publicación y aplicación.
 
 **Antecedente:** muestra `20261205a_examen_final_v1.pdf` proporcionada por el docente en conversación. Se propone la versión `20261205b_examen_final_informatica_aplicada_2026.pdf`, entregada en conversación, no publicada en el repositorio público ni en EDUCA.
 
@@ -144,7 +144,13 @@ Se conserva la metodología de construcción de clases del PDF de referencia: co
 - [x] Revisada la muestra y elaborada propuesta de examen sin soluciones anticipadas.
 - [x] Incorporada la alternativa de una práctica de laboratorio supervisada, en PDF, como sustitución del examen final.
 - [x] Preparada versión PDF para revisión docente en conversación.
-- [ ] Validar fecha, nomenclatura, autorización de IA y versión definitiva.
+- [x] Obtener aprobación docente de la versión revisada.
+- [ ] Confirmar las condiciones institucionales de la convocatoria y la autorización operativa de IA, si corresponde.
 - [ ] Publicar en EDUCA y aplicar evaluación.
 - [ ] Verificar prácticas supervisadas y evaluar evidencias de ambas modalidades.
 - [ ] Registrar cierre sin datos personales, notas individuales ni soluciones reservadas.
+
+
+## Aprobación docente — 04/12/2026
+
+El docente aprobó expresamente la versión revisada `20261205b_examen_final_informatica_aplicada_2026.pdf` en conversación. Se adopta como instrumento de referencia para esta convocatoria, incluyendo la modalidad alternativa de una práctica de laboratorio supervisada presentada en PDF por EDUCA. La aprobación no acredita publicación, aplicación, cierre ni resolución de discrepancias institucionales previas. Se conserva la metodología de construcción de clases.
