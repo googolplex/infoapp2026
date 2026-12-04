@@ -2,7 +2,7 @@
 
 **Asignatura:** Informática Aplicada 2026 — Facultad Politécnica, Universidad Nacional de Asunción (FP-UNA)  
 **Fecha de registro:** 04/12/2026  
-**Estado:** ABIERTA — planificación del examen final  
+**Estado:** ABIERTA — propuesta revisada, pendiente de validación docente  
 **Repositorio/rama:** `googolplex/infoapp2026` / `main`
 
 ## Objetivo
@@ -116,3 +116,35 @@ La misión podrá considerarse completa cuando:
 **Archivo de misión:** `misiones/20261204a_examen_final.md`.
 
 **Próximo hito:** definir el diseño concreto del examen final —modalidad, cantidad de problemas, contenidos integrados, puntaje y condiciones de entrega— y generar el instrumento para estudiantes.
+
+
+## Actualización 04/12/2026 — revisión de la muestra y modalidad alternativa
+
+**Estado:** propuesta revisada preparada para revisión docente; pendiente de publicación y aplicación.
+
+**Antecedente:** muestra `20261205a_examen_final_v1.pdf` proporcionada por el docente en conversación. Se propone la versión `20261205b_examen_final_informatica_aplicada_2026.pdf`, entregada en conversación, no publicada en el repositorio público ni en EDUCA.
+
+### Condiciones del instrumento
+- Fecha indicada en la muestra: sábado 05/12/2026; subsiste la discrepancia histórica del calendario institucional, cuya confirmación no se presume.
+- Grupo de Electrónica y Sistemas de Producción, conforme al antecedente del docente; no se incorpora Marketing en esta edición.
+- Examen práctico presencial de 180 minutos, cuatro problemas de 12,5 puntos, máximo 50 puntos. Matriz por problema: CO 3,5; AN 4; SI 5. Totales: CO 14, AN 16, SI 20.
+- Modalidad A: resolución de los cuatro problemas y entrega de un único PDF en EDUCA.
+- **Modalidad B (decisión expresa del docente):** el alumno podrá oponer al examen final una de sus mejores prácticas de laboratorio desarrolladas durante el semestre bajo supervisión del profesor, subirla a EDUCA en formato PDF y presentarla en reemplazo del examen por problemas. No deberá resolver también el examen. Valoración máxima de 50 puntos con criterios globales equivalentes y posibilidad de explicación personal del procedimiento, resultados y conclusiones.
+- Se propone unificar la nomenclatura en `20261205a_apellido_nombre_examen_final.pdf` para ambas modalidades; requiere revisión docente. El uso de IA queda sujeto a la autorización del profesor y a la verificación y explicación de resultados.
+
+### Mejoras incorporadas a la propuesta
+1. Captura de información: diseño de formulario y construcción/prueba de validaciones RegEx sin patrones resueltos; datos ficticios, privacidad y distinción entre firma gráfica y firma digital criptográfica.
+2. Planillas: conservar datos de cinco lotes, costo y umbral; retirar fórmulas y resultados resueltos; calcular indicadores, distinguir tasa global y promedio de tasas, elaborar gráfico y justificar decisiones.
+3. Búsqueda y seguridad: construir consultas reproducibles, evaluar fuentes, explicar límites de HTTPS y MFA y realizar tres diapositivas con recomendaciones de prevención y respuesta.
+4. Virtualización: proponer y justificar recursos, arquitectura y red; reconocer límites de NAT y otras modalidades; documentar configuración si el entorno lo permite, o propuesta razonada si no; incorporar ergonomía.
+
+Se conserva la metodología de construcción de clases del PDF de referencia: construcción, contraste, evidencia visual y síntesis personal. Se evita la denominación de matriz institucional sin aprobación documentada y se mantiene EF × 0,4 + PEP × 0,6, con EF y PEP en escala compatible.
+
+### Seguimiento
+- [x] Revisada la muestra y elaborada propuesta de examen sin soluciones anticipadas.
+- [x] Incorporada la alternativa de una práctica de laboratorio supervisada, en PDF, como sustitución del examen final.
+- [x] Preparada versión PDF para revisión docente en conversación.
+- [ ] Validar fecha, nomenclatura, autorización de IA y versión definitiva.
+- [ ] Publicar en EDUCA y aplicar evaluación.
+- [ ] Verificar prácticas supervisadas y evaluar evidencias de ambas modalidades.
+- [ ] Registrar cierre sin datos personales, notas individuales ni soluciones reservadas.
